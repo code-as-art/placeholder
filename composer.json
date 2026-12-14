@@ -1,0 +1,9 @@
+{
+    "name": "restator/placeholder",
+    "description": "Placeholder package to reserve the vendor namespace.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.2"
+    }
+}
